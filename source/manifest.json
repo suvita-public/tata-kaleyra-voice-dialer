@@ -1,0 +1,8 @@
+{
+	"name" : "Tata Kaleyra Voice Dialer",
+	"author" : "Vinoj Raj",
+	"version": "0.0.4",
+	"supportedFieldTypes": ["text"],
+	"hideDefaultRequiredMessage": false,
+	"hideDefaultConstraintMessage": false
+}
